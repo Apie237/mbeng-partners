@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight, CalendarDays, MapPin, Award, Globe2, Check } from 'lucide-react'
-import { PRACTICES, INSIGHTS, asset } from '../data/content'
+import { PRACTICES, INSIGHTS, PUBLICATIONS, asset } from '../data/content'
 import { Container, SectionHeading, Button, Eyebrow } from '../components/ui'
 import { InstitutionsStrip, BranchesGrid, Testimonials, InsightCard, CtaBand } from '../components/Sections'
 
@@ -194,6 +194,32 @@ function PaxlsTeaser() {
   )
 }
 
+function FeaturedResearch() {
+  const pub = PUBLICATIONS[0]
+  return (
+    <section className="bg-plum-50/60 py-24">
+      <Container>
+        <div className="grid items-center gap-10 lg:grid-cols-5">
+          <SectionHeading
+            eyebrow="Research"
+            title="Grounded in published research"
+            intro="Our advice on governance and conflict draws on peer-reviewed fieldwork."
+            className="lg:col-span-2"
+          />
+          <div className="rounded-3xl border border-plum-100 bg-white p-8 shadow-card lg:col-span-3">
+            <p className="text-xs font-semibold uppercase tracking-wider text-plum-600">{pub.type} · {pub.year}</p>
+            <h3 className="mt-3 font-display text-xl font-semibold leading-snug text-plum-900">{pub.title}</h3>
+            <p className="mt-2 text-sm italic text-slate">{pub.journal}</p>
+            <Button to="/publications" variant="outline" arrow className="mt-6">
+              View research
+            </Button>
+          </div>
+        </div>
+      </Container>
+    </section>
+  )
+}
+
 function LatestInsights() {
   return (
     <section className="py-24">
@@ -236,6 +262,7 @@ export default function Home() {
       </section>
       <PaxlsTeaser />
       <Testimonials />
+      <FeaturedResearch />
       <LatestInsights />
       <CtaBand />
     </>

@@ -23,8 +23,28 @@ export const NAV = [
   { to: '/about', label: 'About' },
   { to: '/services', label: 'Services' },
   { to: '/paxls-2026', label: 'PAXLS 2026' },
+  { to: '/publications', label: 'Research' },
   { to: '/insights', label: 'Insights' },
   { to: '/contact', label: 'Contact' },
+]
+
+export const PUBLICATIONS = [
+  {
+    title: 'Effectiveness of State and Non-state Land Resource Management Institutions in the Mungo Landscape of Cameroon',
+    authors: ['John Ayuk-Nchong Mbeng', 'Jude Ndzifon Kimengsi', 'Eyong Ayuk Ako Ebot'],
+    journal: 'Journal of Geography, Environment and Earth Science International',
+    year: 2024,
+    type: 'Peer-reviewed journal article',
+    url: 'https://hal.science/hal-05080975',
+    abstract:
+      'Institutions play a pivotal role in governing land and managing conflict around resource sites. Drawing on 310 household surveys and 20 key informant interviews in Njombe-Penja, Mbanga and Loum, the study examines how aware communities are of state and non-state land institutions, and how effective each is.',
+    findings: [
+      'Only 5%, 4% and 6% of respondents reported high awareness of land tenure, mining, and environmental protection laws respectively.',
+      'Perceived effectiveness of state and customary institutions did not differ significantly (χ² = 0.833, p = 0.361).',
+      'State institutions were found more effective overall in shaping land resource management.',
+      'The study recommends joint engagement of state and non-state institutions in the Mungo Corridor.',
+    ],
+  },
 ]
 
 export const INSTITUTIONS = [
