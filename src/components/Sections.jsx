@@ -235,6 +235,8 @@ export function ContactForm({ defaultTopic = '' }) {
 
   return (
     <form onSubmit={onSubmit} className="rounded-3xl border border-plum-100 bg-white p-6 shadow-card sm:p-10">
+      <input type="text" name="_honey" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
+      <input type="hidden" name="_captcha" value="false" />
       <div className="grid gap-5 sm:grid-cols-2">
         <label className="block">
           <span className="mb-2 block text-sm font-medium text-ink">Full name *</span>

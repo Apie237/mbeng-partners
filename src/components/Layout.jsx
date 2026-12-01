@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { Menu, X, Mail, MapPin, ArrowUpRight } from 'lucide-react'
-import { NAV, CONTACT, LOCATIONS, waLink, asset } from '../data/content'
+import { NAV, CONTACT, LOCATIONS, INSIGHTS, waLink, asset } from '../data/content'
 import { Container, Button, WhatsAppIcon } from './ui'
 
 function Logo({ light }) {
@@ -213,8 +213,28 @@ function FloatingWhatsApp() {
   )
 }
 
+const SITE = 'Dr. Mbeng & Partners'
+const PAGE_TITLES = {
+  '/': `${SITE} — Providing Sustainable Solutions`,
+  '/about': `About — ${SITE}`,
+  '/services': `Services — ${SITE}`,
+  '/paxls-2026': `PAXLS 2026 — ${SITE}`,
+  '/insights': `Insights — ${SITE}`,
+  '/contact': `Contact — ${SITE}`,
+}
+
+function pageTitle(pathname) {
+  const path = pathname.replace(/\/+$/, '') || '/'
+  if (PAGE_TITLES[path]) return PAGE_TITLES[path]
+  const post = INSIGHTS.find((i) => path === `/insights/${i.slug}`)
+  return post ? `${post.title} — ${SITE}` : `Page not found — ${SITE}`
+}
+
 export default function Layout() {
   const { pathname, hash } = useLocation()
+  useEffect(() => {
+    document.title = pageTitle(pathname)
+  }, [pathname])
   useEffect(() => {
     if (hash) {
       const el = document.getElementById(hash.slice(1))

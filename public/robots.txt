@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://apie237.github.io/mbeng-partners/sitemap.xml
