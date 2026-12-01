@@ -219,6 +219,7 @@ const PAGE_TITLES = {
   '/about': `About — ${SITE}`,
   '/services': `Services — ${SITE}`,
   '/paxls-2026': `PAXLS 2026 — ${SITE}`,
+  '/publications': `Research — ${SITE}`,
   '/insights': `Insights — ${SITE}`,
   '/contact': `Contact — ${SITE}`,
 }

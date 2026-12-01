@@ -5,6 +5,7 @@ import About from './pages/About'
 import Services from './pages/Services'
 import Paxls from './pages/Paxls'
 import { Insights, InsightDetail } from './pages/Insights'
+import Publications from './pages/Publications'
 import Contact from './pages/Contact'
 import NotFound from './pages/NotFound'
 
@@ -16,6 +17,7 @@ export default function App() {
         <Route path="about" element={<About />} />
         <Route path="services" element={<Services />} />
         <Route path="paxls-2026" element={<Paxls />} />
+        <Route path="publications" element={<Publications />} />
         <Route path="insights" element={<Insights />} />
         <Route path="insights/:slug" element={<InsightDetail />} />
         <Route path="contact" element={<Contact />} />
