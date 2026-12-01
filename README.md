@@ -31,8 +31,9 @@ Images are in `public/images/`.
 Posts to FormSubmit (`https://formsubmit.co/ajax/<email>`). The first submission triggers an activation email to that address.
 
 ## Deploying
-**GitHub Pages (set up):** every push to `main` builds and deploys via `.github/workflows/deploy.yml`.
-One-time: in the repo go to *Settings → Pages → Build and deployment → Source* and choose **GitHub Actions**.
+**GitHub Pages:** every push to `main` builds and deploys via `.github/workflows/deploy.yml`.
+Before the first deployment, a repository administrator must enable Pages in *Settings → Pages → Build and deployment* by choosing **GitHub Actions** as the source.
+If deployment fails with a 404 and “Ensure GitHub Pages has been enabled”, configure Pages there and then rerun the failed workflow from the Actions tab. The workflow token cannot enable Pages itself.
 The site is served at `https://<user>.github.io/<repo>/`. For a custom domain, remove `BASE_PATH` from the workflow.
 
 Netlify (`public/_redirects`) and Vercel (`vercel.json`) also work out of the box.
